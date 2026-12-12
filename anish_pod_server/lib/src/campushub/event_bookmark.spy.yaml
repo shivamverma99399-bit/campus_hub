@@ -1,0 +1,11 @@
+### A user's saved bookmark pointing to a CampusHub event.
+class: EventBookmark
+table: event_bookmark
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  event: CampusEventRecord?, relation(onDelete=Cascade)
+  createdAt: DateTime, default=now
+indexes:
+  event_bookmark_user_event_idx:
+    fields: authUserId, eventId
+    unique: true

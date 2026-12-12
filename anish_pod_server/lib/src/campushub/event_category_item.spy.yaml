@@ -1,0 +1,16 @@
+### An event category supported by CampusHub.
+class: EventCategoryItem
+table: event_category
+fields:
+  ### URL-safe identifier (e.g. hackathons, college-fests).
+  slug: String
+  ### Display name shown in UI filters and badges.
+  name: String
+  ### Short summary of opportunities in this category.
+  description: String
+  ### Display ordering index.
+  sortOrder: int
+indexes:
+  event_category_slug_idx:
+    fields: slug
+    unique: true

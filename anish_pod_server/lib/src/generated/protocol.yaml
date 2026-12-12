@@ -1,0 +1,28 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+bookmark:
+  - listBookmarkedEvents:
+  - listBookmarkedEventIds:
+  - toggleBookmark:
+event:
+  - listCategories:
+  - listEvents:
+  - getEventById:
+profile:
+  - getProfile:
+  - updateProfile:
+greeting:
+  - hello:

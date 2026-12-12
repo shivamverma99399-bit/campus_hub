@@ -1,0 +1,16 @@
+### Student profile metadata linked to a Serverpod AuthUser.
+class: StudentProfileRecord
+table: student_profile
+fields:
+  authUser: module:serverpod_auth_core:AuthUser?, relation(onDelete=Cascade)
+  fullName: String
+  collegeName: String
+  degreeAndYear: String
+  city: String
+  email: String
+  interests: List<String>
+  updatedAt: DateTime, default=now
+indexes:
+  student_profile_user_idx:
+    fields: authUserId
+    unique: true

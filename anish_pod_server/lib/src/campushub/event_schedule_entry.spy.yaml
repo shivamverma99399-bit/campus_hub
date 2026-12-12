@@ -1,0 +1,6 @@
+### A single timeline milestone inside a CampusHub event schedule.
+class: EventScheduleEntry
+fields:
+  timeLabel: String
+  title: String
+  detail: String

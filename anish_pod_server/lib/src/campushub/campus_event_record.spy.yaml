@@ -1,0 +1,28 @@
+### A college event or student opportunity stored in PostgreSQL.
+class: CampusEventRecord
+table: campus_event
+fields:
+  title: String
+  organizingCollege: String
+  city: String
+  categorySlug: String
+  eventDate: DateTime
+  registrationDeadline: DateTime
+  mode: String
+  venue: String
+  shortTagline: String
+  description: String
+  eligibility: String
+  prizeInfo: String
+  schedule: List<EventScheduleEntry>
+  registrationUrl: String
+  bannerSeed: int
+  isFeatured: bool, default=false
+  isTrending: bool, default=false
+  isSampleData: bool, default=true
+  createdAt: DateTime, default=now
+indexes:
+  campus_event_category_idx:
+    fields: categorySlug
+  campus_event_date_idx:
+    fields: eventDate
